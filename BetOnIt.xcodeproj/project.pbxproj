@@ -1,0 +1,598 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C88F5AC65AAFD3B9083DD96 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A69DAD19A58875DAA935925 /* AuthViewModel.swift */; };
+		11A622AC5F22C93D003101E8 /* ArenaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89B1A87BFDDDB86F87FD9E77 /* ArenaView.swift */; };
+		123532E7E6F9CE4BFA7E6491 /* BetConfirmationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 863D37DD30C153EBDD60513E /* BetConfirmationView.swift */; };
+		1F773F00ACA18600218D220C /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03ABEF4BC9601EFD902B2B58 /* StorageService.swift */; };
+		231F3F7DBBBF68F58293D4E1 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75374660B5CF509D1D88DDC6 /* CameraView.swift */; };
+		2951B12373202BEBF89AB78B /* ProofReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E351F0B38C444C6D88F0007 /* ProofReviewView.swift */; };
+		2D7995012FEA66F01BCEB6E2 /* Bet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D33F7B2C3C2EEF3FE4A5D01 /* Bet.swift */; };
+		3096DD01CDDBDDAB2464D5FD /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D02C1EAE38A6E689C9D1F3 /* ProfileViewModel.swift */; };
+		3387419D8174381D6F9F5FA8 /* FriendsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9554D409B8585A8E1398804 /* FriendsViewModel.swift */; };
+		3422F6D68D77C7DBA8AF0CB8 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06605A6E6DBA5079E17B711E /* Constants.swift */; };
+		3E713D568EE90B7F88C08631 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2368DA510DCEC0DC966DFBE7 /* OnboardingView.swift */; };
+		4703047C14ED2FFB8EF3F255 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7DC41AD30D018A55F0EFC06 /* AuthService.swift */; };
+		4A7C4F93FB46CC43BC5BCD93 /* BetOnItApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EE668C16F9E6DA67F578F95 /* BetOnItApp.swift */; };
+		4C93AA3CD088F8986F68881C /* ChallengerPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 344B067E5B49FA998586DE9D /* ChallengerPickerView.swift */; };
+		513681F32CB2E9D54B8A923B /* Settlement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26934256AEA5FF56E564B9EE /* Settlement.swift */; };
+		577B2D0C24E7B02944FD6171 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 946B36D24685964A4AFCE3B6 /* LoginView.swift */; };
+		588874A32BD8FDC80DA0C4BF /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B09AB99C7C4DD91F17F249C2 /* NotificationService.swift */; };
+		5D1DFD4D9CCC4ABF3CF02332 /* Friendship.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36262A91813807D9110E4C98 /* Friendship.swift */; };
+		6F401D00CCB527B80CC1978C /* BetDescriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A962C3C0ADA7922DEA2E154 /* BetDescriptionView.swift */; };
+		8857D7F0A41123A1CC9A0BEC /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA4FD08079A837ECA15E8BF /* StatusBadge.swift */; };
+		98B49DBAE0545CDDD4E39A73 /* DeadlinePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A03032D3783E1595F02BE42 /* DeadlinePickerView.swift */; };
+		9A5ED0C391C52902CCFAF17A /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 130A83F65B58F2819A949578 /* Supabase */; };
+		A1FA319856D9E4E4C2A1479C /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15CE8E57938F735E33103DB6 /* Extensions.swift */; };
+		A42EBDEC3EC50547414F3959 /* BetDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61C6A3B5D5A6ED5B5AE8F9A6 /* BetDetailView.swift */; };
+		A7F53FB1C433473206BFB58D /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 937792C4F6BE2C51C5B54C94 /* Profile.swift */; };
+		B1709BBF9F2CC01B95F3C0DB /* BetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC44AE1D2DA43083E0E11960 /* BetService.swift */; };
+		B51FEF2B70FD57A58D835910 /* SupabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 793EE7EB6C6B634A0A7C4A79 /* SupabaseService.swift */; };
+		B6E3F1340EEEBEE6B2687364 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB8C2AFD51B5524E8CE5904A /* ProfileView.swift */; };
+		C02E78828DD371F87AA86A5D /* SettlementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3C50B1D49875572D7C4C31 /* SettlementView.swift */; };
+		CF7FB08D40F93C2D1505B950 /* BetCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9558820631B0340B361B658 /* BetCardView.swift */; };
+		D068C86B0F2979B5D6C30753 /* AmountPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A677E53CFF9D55AC09F3528 /* AmountPickerView.swift */; };
+		D15135662BEAC56A8BA8533F /* Proof.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD565286834D184A6132A1F5 /* Proof.swift */; };
+		D2C587B0B4F7641C5B572B1D /* ProofViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DF08209E5299273C35ECF75 /* ProofViewModel.swift */; };
+		F6CBA3A259482B2E24F729B2 /* BetsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207CD6EBEA01939C7F6569D3 /* BetsViewModel.swift */; };
+		FD73B6740A79650A406F4385 /* ProgressBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9D4400354C0CBA44D6557D1 /* ProgressBar.swift */; };
+		FDA54F6CD92D882DFC6BC273 /* FriendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC650F563BD6952EBF14BFB /* FriendsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03ABEF4BC9601EFD902B2B58 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		06605A6E6DBA5079E17B711E /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		0E351F0B38C444C6D88F0007 /* ProofReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProofReviewView.swift; sourceTree = "<group>"; };
+		15CE8E57938F735E33103DB6 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		207CD6EBEA01939C7F6569D3 /* BetsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetsViewModel.swift; sourceTree = "<group>"; };
+		2368DA510DCEC0DC966DFBE7 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		26934256AEA5FF56E564B9EE /* Settlement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settlement.swift; sourceTree = "<group>"; };
+		2A677E53CFF9D55AC09F3528 /* AmountPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmountPickerView.swift; sourceTree = "<group>"; };
+		2B3C50B1D49875572D7C4C31 /* SettlementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementView.swift; sourceTree = "<group>"; };
+		30D02C1EAE38A6E689C9D1F3 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		344B067E5B49FA998586DE9D /* ChallengerPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengerPickerView.swift; sourceTree = "<group>"; };
+		36262A91813807D9110E4C98 /* Friendship.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Friendship.swift; sourceTree = "<group>"; };
+		3AC650F563BD6952EBF14BFB /* FriendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendsView.swift; sourceTree = "<group>"; };
+		3D33F7B2C3C2EEF3FE4A5D01 /* Bet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bet.swift; sourceTree = "<group>"; };
+		3DA4FD08079A837ECA15E8BF /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		61C6A3B5D5A6ED5B5AE8F9A6 /* BetDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetDetailView.swift; sourceTree = "<group>"; };
+		6A69DAD19A58875DAA935925 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		75374660B5CF509D1D88DDC6 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		793EE7EB6C6B634A0A7C4A79 /* SupabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseService.swift; sourceTree = "<group>"; };
+		7A03032D3783E1595F02BE42 /* DeadlinePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadlinePickerView.swift; sourceTree = "<group>"; };
+		863D37DD30C153EBDD60513E /* BetConfirmationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetConfirmationView.swift; sourceTree = "<group>"; };
+		89B1A87BFDDDB86F87FD9E77 /* ArenaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArenaView.swift; sourceTree = "<group>"; };
+		8A962C3C0ADA7922DEA2E154 /* BetDescriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetDescriptionView.swift; sourceTree = "<group>"; };
+		8A9F1BD6442422BDDD5BA531 /* BetOnIt.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BetOnIt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8DF08209E5299273C35ECF75 /* ProofViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProofViewModel.swift; sourceTree = "<group>"; };
+		937792C4F6BE2C51C5B54C94 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		946B36D24685964A4AFCE3B6 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		9EE668C16F9E6DA67F578F95 /* BetOnItApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetOnItApp.swift; sourceTree = "<group>"; };
+		A9554D409B8585A8E1398804 /* FriendsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendsViewModel.swift; sourceTree = "<group>"; };
+		B09AB99C7C4DD91F17F249C2 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		B9558820631B0340B361B658 /* BetCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetCardView.swift; sourceTree = "<group>"; };
+		CB8C2AFD51B5524E8CE5904A /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		D7DC41AD30D018A55F0EFC06 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		DC44AE1D2DA43083E0E11960 /* BetService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetService.swift; sourceTree = "<group>"; };
+		F9D4400354C0CBA44D6557D1 /* ProgressBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressBar.swift; sourceTree = "<group>"; };
+		FD565286834D184A6132A1F5 /* Proof.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Proof.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		821C7630B11794164C89EEE6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A5ED0C391C52902CCFAF17A /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1954DF5BA116FEB750458BDE /* Arena */ = {
+			isa = PBXGroup;
+			children = (
+				89B1A87BFDDDB86F87FD9E77 /* ArenaView.swift */,
+			);
+			path = Arena;
+			sourceTree = "<group>";
+		};
+		294469AC2C870AA150BCE5A8 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D7DC41AD30D018A55F0EFC06 /* AuthService.swift */,
+				DC44AE1D2DA43083E0E11960 /* BetService.swift */,
+				B09AB99C7C4DD91F17F249C2 /* NotificationService.swift */,
+				03ABEF4BC9601EFD902B2B58 /* StorageService.swift */,
+				793EE7EB6C6B634A0A7C4A79 /* SupabaseService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		31A5AD34DCD82B49BBA0D60F /* BetDetail */ = {
+			isa = PBXGroup;
+			children = (
+				61C6A3B5D5A6ED5B5AE8F9A6 /* BetDetailView.swift */,
+			);
+			path = BetDetail;
+			sourceTree = "<group>";
+		};
+		3AB2ED4114731E36A210BE86 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9EE668C16F9E6DA67F578F95 /* BetOnItApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3ED5AC741075798AB0D789FA /* BetCreation */ = {
+			isa = PBXGroup;
+			children = (
+				2A677E53CFF9D55AC09F3528 /* AmountPickerView.swift */,
+				863D37DD30C153EBDD60513E /* BetConfirmationView.swift */,
+				8A962C3C0ADA7922DEA2E154 /* BetDescriptionView.swift */,
+				344B067E5B49FA998586DE9D /* ChallengerPickerView.swift */,
+				7A03032D3783E1595F02BE42 /* DeadlinePickerView.swift */,
+			);
+			path = BetCreation;
+			sourceTree = "<group>";
+		};
+		521818884BD99BCDCEE963FD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3D33F7B2C3C2EEF3FE4A5D01 /* Bet.swift */,
+				36262A91813807D9110E4C98 /* Friendship.swift */,
+				937792C4F6BE2C51C5B54C94 /* Profile.swift */,
+				FD565286834D184A6132A1F5 /* Proof.swift */,
+				26934256AEA5FF56E564B9EE /* Settlement.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5816B53AEFBA8F8FEA7FFEEF /* Settlement */ = {
+			isa = PBXGroup;
+			children = (
+				2B3C50B1D49875572D7C4C31 /* SettlementView.swift */,
+			);
+			path = Settlement;
+			sourceTree = "<group>";
+		};
+		5F42C5FF3943BA385BE9A436 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6A69DAD19A58875DAA935925 /* AuthViewModel.swift */,
+				207CD6EBEA01939C7F6569D3 /* BetsViewModel.swift */,
+				A9554D409B8585A8E1398804 /* FriendsViewModel.swift */,
+				30D02C1EAE38A6E689C9D1F3 /* ProfileViewModel.swift */,
+				8DF08209E5299273C35ECF75 /* ProofViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		70954B297BF5E47A98F52216 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1954DF5BA116FEB750458BDE /* Arena */,
+				BAA4D8D69F8F21527CC80725 /* Auth */,
+				3ED5AC741075798AB0D789FA /* BetCreation */,
+				31A5AD34DCD82B49BBA0D60F /* BetDetail */,
+				EB78EBDFB5C244D1176A7FD1 /* Components */,
+				9F90316D0AF6A4E56D3EBA8C /* Friends */,
+				98EAD3EAEA5606EAE4FD550E /* Profile */,
+				B146556A496DA4A9F04F0458 /* Proof */,
+				5816B53AEFBA8F8FEA7FFEEF /* Settlement */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		77944A5E53ABFD4DACEE604F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		98EAD3EAEA5606EAE4FD550E /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				CB8C2AFD51B5524E8CE5904A /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		9C755FBBEB156409273979A9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8A9F1BD6442422BDDD5BA531 /* BetOnIt.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9F90316D0AF6A4E56D3EBA8C /* Friends */ = {
+			isa = PBXGroup;
+			children = (
+				3AC650F563BD6952EBF14BFB /* FriendsView.swift */,
+			);
+			path = Friends;
+			sourceTree = "<group>";
+		};
+		B146556A496DA4A9F04F0458 /* Proof */ = {
+			isa = PBXGroup;
+			children = (
+				75374660B5CF509D1D88DDC6 /* CameraView.swift */,
+				0E351F0B38C444C6D88F0007 /* ProofReviewView.swift */,
+			);
+			path = Proof;
+			sourceTree = "<group>";
+		};
+		BAA4D8D69F8F21527CC80725 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				946B36D24685964A4AFCE3B6 /* LoginView.swift */,
+				2368DA510DCEC0DC966DFBE7 /* OnboardingView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		D784D7F580C6FB43D986D37F = {
+			isa = PBXGroup;
+			children = (
+				F3220BA76546457AE215FDB9 /* BetOnIt */,
+				9C755FBBEB156409273979A9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DDA8A4AF69EA58BA7962A457 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				06605A6E6DBA5079E17B711E /* Constants.swift */,
+				15CE8E57938F735E33103DB6 /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		EB78EBDFB5C244D1176A7FD1 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B9558820631B0340B361B658 /* BetCardView.swift */,
+				F9D4400354C0CBA44D6557D1 /* ProgressBar.swift */,
+				3DA4FD08079A837ECA15E8BF /* StatusBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F3220BA76546457AE215FDB9 /* BetOnIt */ = {
+			isa = PBXGroup;
+			children = (
+				3AB2ED4114731E36A210BE86 /* App */,
+				521818884BD99BCDCEE963FD /* Models */,
+				77944A5E53ABFD4DACEE604F /* Resources */,
+				294469AC2C870AA150BCE5A8 /* Services */,
+				DDA8A4AF69EA58BA7962A457 /* Utilities */,
+				5F42C5FF3943BA385BE9A436 /* ViewModels */,
+				70954B297BF5E47A98F52216 /* Views */,
+			);
+			path = BetOnIt;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3F723CB48AC665DE111FAFB8 /* BetOnIt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D2CC8864A302BAC5BB6A5DD3 /* Build configuration list for PBXNativeTarget "BetOnIt" */;
+			buildPhases = (
+				58A070CF6AE4E6F3E74D4580 /* Sources */,
+				821C7630B11794164C89EEE6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BetOnIt;
+			packageProductDependencies = (
+				130A83F65B58F2819A949578 /* Supabase */,
+			);
+			productName = BetOnIt;
+			productReference = 8A9F1BD6442422BDDD5BA531 /* BetOnIt.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B25CED7D9573BDD165D93CCB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 8A90B58135C35B824F7BEAB5 /* Build configuration list for PBXProject "BetOnIt" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D784D7F580C6FB43D986D37F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2B3CD8313E5686189CF76C6E /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3F723CB48AC665DE111FAFB8 /* BetOnIt */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		58A070CF6AE4E6F3E74D4580 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D068C86B0F2979B5D6C30753 /* AmountPickerView.swift in Sources */,
+				11A622AC5F22C93D003101E8 /* ArenaView.swift in Sources */,
+				4703047C14ED2FFB8EF3F255 /* AuthService.swift in Sources */,
+				0C88F5AC65AAFD3B9083DD96 /* AuthViewModel.swift in Sources */,
+				2D7995012FEA66F01BCEB6E2 /* Bet.swift in Sources */,
+				CF7FB08D40F93C2D1505B950 /* BetCardView.swift in Sources */,
+				123532E7E6F9CE4BFA7E6491 /* BetConfirmationView.swift in Sources */,
+				6F401D00CCB527B80CC1978C /* BetDescriptionView.swift in Sources */,
+				A42EBDEC3EC50547414F3959 /* BetDetailView.swift in Sources */,
+				4A7C4F93FB46CC43BC5BCD93 /* BetOnItApp.swift in Sources */,
+				B1709BBF9F2CC01B95F3C0DB /* BetService.swift in Sources */,
+				F6CBA3A259482B2E24F729B2 /* BetsViewModel.swift in Sources */,
+				231F3F7DBBBF68F58293D4E1 /* CameraView.swift in Sources */,
+				4C93AA3CD088F8986F68881C /* ChallengerPickerView.swift in Sources */,
+				3422F6D68D77C7DBA8AF0CB8 /* Constants.swift in Sources */,
+				98B49DBAE0545CDDD4E39A73 /* DeadlinePickerView.swift in Sources */,
+				A1FA319856D9E4E4C2A1479C /* Extensions.swift in Sources */,
+				FDA54F6CD92D882DFC6BC273 /* FriendsView.swift in Sources */,
+				3387419D8174381D6F9F5FA8 /* FriendsViewModel.swift in Sources */,
+				5D1DFD4D9CCC4ABF3CF02332 /* Friendship.swift in Sources */,
+				577B2D0C24E7B02944FD6171 /* LoginView.swift in Sources */,
+				588874A32BD8FDC80DA0C4BF /* NotificationService.swift in Sources */,
+				3E713D568EE90B7F88C08631 /* OnboardingView.swift in Sources */,
+				A7F53FB1C433473206BFB58D /* Profile.swift in Sources */,
+				B6E3F1340EEEBEE6B2687364 /* ProfileView.swift in Sources */,
+				3096DD01CDDBDDAB2464D5FD /* ProfileViewModel.swift in Sources */,
+				FD73B6740A79650A406F4385 /* ProgressBar.swift in Sources */,
+				D15135662BEAC56A8BA8533F /* Proof.swift in Sources */,
+				2951B12373202BEBF89AB78B /* ProofReviewView.swift in Sources */,
+				D2C587B0B4F7641C5B572B1D /* ProofViewModel.swift in Sources */,
+				513681F32CB2E9D54B8A923B /* Settlement.swift in Sources */,
+				C02E78828DD371F87AA86A5D /* SettlementView.swift in Sources */,
+				8857D7F0A41123A1CC9A0BEC /* StatusBadge.swift in Sources */,
+				1F773F00ACA18600218D220C /* StorageService.swift in Sources */,
+				B51FEF2B70FD57A58D835910 /* SupabaseService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		43FFACD3C741B470E75C9C6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bet On It";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.betonit.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		58C9521E6443073FC66EC1EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Bet On It needs camera access to capture proof of your completed bets.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Bet On It uses your location to timestamp proof submissions.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Bet On It needs microphone access to record video proof.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D0B8332F5E7A853D6101A8C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bet On It";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.betonit.app;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FC339EB444093122F8362FBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Bet On It needs camera access to capture proof of your completed bets.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Bet On It uses your location to timestamp proof submissions.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Bet On It needs microphone access to record video proof.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8A90B58135C35B824F7BEAB5 /* Build configuration list for PBXProject "BetOnIt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58C9521E6443073FC66EC1EC /* Debug */,
+				FC339EB444093122F8362FBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D2CC8864A302BAC5BB6A5DD3 /* Build configuration list for PBXNativeTarget "BetOnIt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D0B8332F5E7A853D6101A8C0 /* Debug */,
+				43FFACD3C741B470E75C9C6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2B3CD8313E5686189CF76C6E /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.41.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		130A83F65B58F2819A949578 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2B3CD8313E5686189CF76C6E /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B25CED7D9573BDD165D93CCB /* Project object */;
+}
